@@ -7,7 +7,7 @@ const API_URL = process.env.REACT_APP_API_URL || "http://localhost:13000";
 interface DashboardData {
   totalUsers: number;
   activeSwaps: number;
-  newSignups: number;
+  newSignUps: number;
 }
 
 const Dashboard: React.FC = () => {
@@ -90,9 +90,9 @@ const Dashboard: React.FC = () => {
           <Card>
             <CardContent>
               <Typography variant="h6" gutterBottom>
-                New Signups
+                New SignUps
               </Typography>
-              <Typography variant="h4">{data?.newSignups}</Typography>
+              <Typography variant="h4">{data?.newSignUps}</Typography>
             </CardContent>
           </Card>
         </Box>
