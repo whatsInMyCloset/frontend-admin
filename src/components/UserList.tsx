@@ -1,12 +1,16 @@
 import { List, Datagrid, TextField, TextInput } from 'react-admin';
 
-// Define the filter component with proper TypeScript types
+// Filters for the search input
 const filters = [
-  <TextInput label="Search" source="q" alwaysOn />,
+  <TextInput key="search" label="Search" source="q" alwaysOn />,
 ];
 
 export const UserList = () => (
-  <List filters={filters}>
+  <List
+    filters={filters}
+    perPage={50} 
+    sort={{ field: 'id', order: 'ASC' }}
+  >
     <Datagrid>
       <TextField source="id" />
       <TextField source="name" />

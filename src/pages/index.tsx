@@ -1,5 +1,3 @@
-// pages/index.tsx
-
 import dynamic from 'next/dynamic';
 
 // Dynamically import the AdminPanel with SSR disabled (because it uses `document`)
