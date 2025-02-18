@@ -1,0 +1,12 @@
+services:
+  admin:
+    build:
+      context: ..  # Set the context to the parent directory
+      dockerfile: docker/Dockerfile  # Path to the Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ../.next:/app/.next  # Optional: Persist .next folder for development
+    restart: unless-stopped
