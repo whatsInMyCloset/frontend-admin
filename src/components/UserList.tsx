@@ -13,8 +13,9 @@ export const UserList = () => (
   >
     <Datagrid>
       <TextField source="id" />
-      <TextField source="name" />
+      <TextField source="username" />
       <TextField source="email" />
+      <TextField source="registeredAt" />
     </Datagrid>
   </List>
 );
